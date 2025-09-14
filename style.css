@@ -1,0 +1,117 @@
+
+    body {
+      background: linear-gradient(to top, plum, skyblue);
+      margin: 0;
+      padding: 0;
+      font-family:'Lora',serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      text-align: center;
+      font-size: larger;
+      font-weight: bolder;
+    }
+    header {
+      background: linear-gradient(to right, plum, skyblue);
+      text-align: center;
+      padding: 0px;
+      font-family: 'Playfair Display',serif;
+    }
+    .hero {
+      background: linear-gradient(to top, #f3e6ff, #e6f7ff);
+      margin: 10px;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+      border: 1px solid black;
+    }
+    .poem-profile {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .poem {
+      background: url("OIP.jpg") no-repeat center/cover;
+      color: black;
+      text-align: left;
+      font-family: 'Playfair Display',serif;
+      width: 300px;
+      padding: 10px;
+      border: 1px ;
+      border-radius: 8px;
+      white-space: pre-line;
+      position: relative;
+    }
+    .profile {
+      text-align: center;
+    }
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid black;
+          
+    }
+    .profile p {
+      margin: 10px;
+    }
+    .profile a {
+      display: block;
+      margin-top: 10px;
+      font-size: large;
+      color: deeppink;
+    
+    }
+    .profile a:hover {
+      color: purple;
+    }
+    .profile a:visited{
+      color:darkcyan
+    }
+    .profile .fa-instagram {
+      font-size: 25px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    .profile .fa-regular {
+      font-size: 25px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    .subscribe {
+      margin-top: 20px;
+    }
+    .subscribe input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 5px;
+      border: 1px solid black;
+    }
+    .subscribe button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: deeppink;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .subscribe button:hover {
+      background-color: purple;
+    }
+    footer {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: auto;
+    }
+    @media (max-width: 600px) {
+      .poem-profile {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+    }
+  

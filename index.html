@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/d8c395e00e.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Lora&display=swap" rel="stylesheet">
+
+  <header>
+    <h1>WELCOME 🙏!!!</h1>
+    <p>Poetry - An art of expression in words.</p>
+  </header>
+
+  <section class="hero">
+    <p>Hello everyone 👋</p>
+    <p>Step into the world of poetry where words breathe, emotions awaken, and every line tells a story.</p>
+    <div class="poem-profile">   
+      <div class="poem">
+        <pre>
+  I thought it was just
+  a song playing—
+
+  until my heart ached
+  when I saw myself
+  standing in the place
+  of the girl.
+
+  Perhaps because
+  she was like me:
+
+  leaving the one she loved,
+  for the love
+  he chose.
+        </pre>
+      </div>
+      <div class="profile">
+        <img src="author.jpg" alt="Author Profile">
+        <p><strong>By: Poojitha Singotam</strong></p>
+        <a href="https://instagram.com/p00jitha.21/">
+          <i class="fa-brands fa-instagram"></i>Follow me
+        </a>
+        <a href="https://mail.google.com/mail/u/1/#inbox?compose=new">
+            <i class="fa-regular fa-envelope"></i>Email me
+        </a>
+      </div>
+    </div>
+    <div class="subscribe">
+      <p>Want to read poems daily? Subscribe below:</p>
+      <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+  <script> const form = document.querySelector('form'); 
+    form.addEventListener('submit', function(event) { 
+      event.preventDefault(); 
+      alert('Thank you for subscribing! Enjoy reading!'); 
+      form.reset(); }); 
+    </script>
+  <footer>
+    <p>&copy; 2025 Poetry World | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
